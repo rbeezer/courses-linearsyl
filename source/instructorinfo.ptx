@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="instructorinfo" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Contact</title>
+
+  <p>
+    <dl>
+      <li><title>Instructor</title> Jennifer Nordstrom</li>
+      <li><title>Office</title>Taylor 205</li>
+      <li><title>Drop in Hours</title><p>MWF: 9:00-10:00; M: 2:30-4:00; T: 2:00-3:00. I will also often be available on Friday afternoons.</p>
+      <p>But feel free to drop by any time.</p> </li>
+      <li><title>Contact</title> <email>jfirkins@linfield.edu</email></li>
+    </dl>
+  </p>
+
+</section>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="objectives250" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Course Learning Outcomes</title>
+
+   <p> <objectives>
+    <ol>
+      <li><p> To understand to the basic concepts of vector spaces and matrices.</p></li>
+      <li><p> To become familiar with computational aspects of matrix theory including systems of equations, eigenvalues, and reduced and canonical forms.</p></li>
+      <li><p>To build facility with matrix computations.</p></li>
+      <li><p>To become familiar with applications such as population models and Markov chains.</p></li>
+      <li><p>To improve the ability to think logically and abstractly</p></li>
+      <li><p>To develop problem solving ability.</p></li>
+    </ol></objectives>
+  </p>
+
+  
+  
+</section>

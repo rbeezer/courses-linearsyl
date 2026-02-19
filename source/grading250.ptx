@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="grading150" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Grading Information</title>
+
+  <introduction><p>The following includes descriptions of the graded components of the course and the grading scale.</p></introduction>
+
+  <subsection xml:id="SS_gradecomp250"><title>Graded Components</title>
+
+    <paragraphs xml:id="G_homework"><title>Homework</title>
+      <p>Homework will be due two times per week, generally Tuesdays and Fridays. It will be due at 3:00 pm on the due date. All homework assignments are posted on the webpage <url href="https://nordstrommath.com/courses/M250_hw.html">MATH 250 Assignments</url>. Part of doing homework is reading the text. The text contains additional examples and material that may be relevant for homework and quizzes. All homework may be rewritten for full credit. All rewrites are due one week following the original due date. Late homework will be accepted within one week the due date. Note that the rewrite deadline is firm, so late homework may not be eligible for rewriting.</p>
+      <p>
+      <ul>
+        <li><p>How to turn in? Written assignments, generally not accepted electronically.</p></li>
+        <li><p>Late submission accepted? Yes. Accepted within 1 week.</p></li>
+        <li><p>Corrections allowed? Yes. Accepted withing 1 week of original due date.</p></li>
+      </ul>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="G_previewact"><title>Preview Activities and PROTEUS Questions</title>
+      <p>At the start of each section, there is a <q>Preview Activity.</q> You are required to complete these BEFORE we start the section.  To get credit, you need to complete these in Runestone. They are not graded for accuracy, but just for completion. Since the point of these questions is to be prepared for class, you will only get credit if they are completed within 24 hours from when we start the section.</p>
+
+      <p>Also in Runestone, there are PROTEUS Questions. These questions are part of an NSF grant project. The grant and the necessary consent forms will be discussed in class. You are not required to be part of the grant, however, the PROTEUS questions are still required as part of your grade. As with the Preview Activities you will only be graded on completion of the questions. The due dates for the PROTEUS Questions will be the same as the Homework for the section and will have the same late policy as the homework.</p>
+
+      <p>Due dates for Preview Activities correspond to start dates for the sections as found in the <xref ref="schedule250" text="title" /></p>
+      <p>Due dates for the PROTEUS Questions correspond to the Homework due dates as found on <url href="https://nordstrommath.com/courses/M250_hw.html">MATH 250 Assignments</url>.</p>
+      <p>
+      <ul>
+        <li><p>How to turn in? Completed in the textbook on Runestone.</p></li>
+        <li><p>Late submission accepted? Yes, 24 hours Preview Activities, 1 week for PROTEUS Questions.</p></li>
+      </ul>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="quizzes"><title>Quizzes</title>
+      <p>There will be six quizzes. The quizzes will be completed in class. You may use Sage for some computations. The quizzes are every two weeks. You may retake any quiz. It is recommended that make-up quizzes be completed within one week.  The final deadline to retake a quiz is 3 pm on Reading Day, Friday, May 22. Each quiz may be retaken only once. </p>
+
+      <p>
+      <dl>
+        <li><title>Quiz 1</title><p> Friday, Feb. 27.</p></li>
+        <li><title>Quiz 2</title><p> Friday, Mar. 13.</p></li>
+        <li><title>Quiz 3</title><p> Friday, Apr. 3.</p></li>
+        <li><title>Quiz 4</title><p> Friday, Apr. 17.</p></li>
+        <li><title>Quiz 5</title><p> Friday, May 1.</p></li>
+        <li><title>Quiz 6</title><p> Friday, May 15.</p></li>
+      </dl>
+      </p>
+
+
+      <p>
+      <ul>
+        <li><p>When? Every other Friday.</p></li>
+        <li><p>What if I miss a quiz? You can retake any quiz. However, there is only one retake, so make sure if you miss a quiz, you are prepared for the retake.</p></li>
+        <li>How do I retake a quiz? Schedule a time with me to take it outside of class.</li>
+      </ul>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="G_RAT"><title>Readiness Assurance Checks</title>
+    <p>At the start of each module, you will take a multiple choice assessment (iRAT) based on assigned material. After submitting you answers, you will work with your team on the same assessment (tRAT), submitting team answers. Your scores on both the iRAT and the tRAT will be averaged for your RAT score. If you are unable to be at class for the RAT process, you may take the iRAT before the next class period. Your iRAT will stand as your score. If you miss a RAT and are unable to make it up before the next class, I will drop one RAT score. </p>
+
+
+    <p>
+    <dl>
+      <li><title>RAT 1</title><p> Tuesday, Feb. 10.</p></li>
+      <li><title>RAT 2</title><p> Monday, Feb. 23.</p></li>
+      <li><title>RAT 3</title><p> Tuesday, Mar. 31.</p></li>
+      <li><title>RAT 4</title><p> Wednesday, Apr. 22.</p></li>
+    </dl>
+    </p>
+
+    <p>
+    <ul>
+      <li><p>When? Before each new chapter.</p></li>
+      <li><p>What if I miss a RAT? You can take the iRAT before the next class, but not the tRAT. Your iRAT will be used for both parts of your RAT score.</p></li>
+      <li>How do I retake a RAT? Schedule a time with me to take it before the next class.</li>
+    </ul>
+    </p>
+    </paragraphs>
+
+    <paragraphs xml:id="G_team"><title>Team and Community</title>
+    <p>Each section will have several activities that you will work on with your team. You will work in groups of 4-6 students on the activities. You will not be assessed on your team's specific answers to the activities, but you will be assessed on your general engagement with your team. This includes attendance, participation, and teamwork.  There will be both a peer evaluation score and a faculty evaluation score. If you are unable to be in class, it is your responsibility to check with your team about what activities you missed.</p>
+
+    <p>Over-reliance on AI tools to do mathematics is often a replacement for doing mathematics with other people. This can impact your ability to learn, evaluate, and communicate mathematics. Evidence of such use will affect your community grade. See the AI statement for the specifics of appropriate uses for this course.</p>
+    </paragraphs>
+
+   <!--<paragraphs xml:id="G_dailyquest"><title>Daily Questions</title><p>At the start of class almost every day you will be asked to answer (and turn in your answer to) the Daily Question. These will be questions on previous material. The purpose of these is primarily diagnostic, not evaluative. They will be graded on a pass/ no pass (P/NP) basis. You may receive a NP on five Daily Questions with no penalty, after that, you will lose 3% of the Daily Question grade for each NP. There are absolutely no make-up questions. A missed Daily Question counts as a NP. It is important to arrive to class on time, as these will only take a few minutes. Excused absences such as for athletics or field trips will not count against your Daily Question grade.
+<ul>
+  <li><p>How to turn in? Done on paper and turned in during class.</p></li>
+  <li><p>Late submission accepted? No.</p></li>
+</ul>
+</p></paragraphs>-->
+
+</subsection>
+
+<subsection><title>Grading System</title>
+
+<p>Grades will be determined as follows:
+
+<tabular>
+            <row>
+              <cell>Homework</cell>
+              <cell >40%</cell>
+            </row>
+            <row>
+              <cell>Preview Activities asn PROTEUS Question</cell>
+              <cell >10%</cell>
+            </row>
+            <row>
+              <cell>Quizzes</cell>
+              <cell >30%</cell>
+            </row>
+
+            <row>
+              <cell>RATs</cell>
+              <cell >10%</cell>
+            </row>
+
+            <row>
+              <cell>Team and Community</cell>
+              <cell >10%</cell>
+            </row>
+
+
+</tabular></p>
+
+<p>Letter grades correspond to the following percentages:</p>
+
+<tabular>
+  <row>
+              <cell>A-, A</cell>
+              <cell >90-100%</cell>
+            </row>
+
+            <row>
+              <cell>B-, B, B+</cell>
+              <cell >80-89%</cell>
+            </row>
+
+            <row>
+              <cell>C-, C, C+</cell>
+              <cell >65-79%</cell>
+            </row>
+
+            <row>
+              <cell>D</cell>
+              <cell >55-64%</cell>
+            </row>
+
+          
+</tabular>
+
+</subsection>
+</section>
+
+

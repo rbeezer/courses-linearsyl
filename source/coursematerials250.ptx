@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="materials250" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Course Materials</title>
+
+  <p>The text for this course is <url ref="https://understandinglinearalgebra.org/home.html" visual="https://understandinglinearalgebra.org"><pubtitle>Understanding Linear Algebra</pubtitle></url> by David Austin. The text can be used online, or you can download a pdf version for free.</p>
+
+  <p>We will also be accessing the text through <url ref="https://landing.runestone.academy/" visual="https://landing.runestone.academy/">Runestone Academy</url>. You will need to create a free account on Runestone using the instructions provided in class. When you register on Runestone you will need to enroll in our course: Linfield_JNordstrom_S26_ULA.</p>
+
+  <p>For the in-class activities we will be using  <url ref="https://nordstrommath.com/TBIL_ULA/frontmatter.html" visual="https://nordstrommath.com/TBIL_ULA/"><pubtitle>TBIL Activities for Understanding Linear Algebra</pubtitle></url>.</p>
+
+  
+</section>
