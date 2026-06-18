@@ -6,7 +6,7 @@
 
   <p>
     <tabular>
-      <row header="yes" bottom="minor" align="center">
+      <row header="yes" bottom="minor" halign="left">
         <cell >Week</cell>
         <cell >Mon</cell>
         <cell >Tues</cell>
