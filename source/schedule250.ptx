@@ -4,7 +4,6 @@
 
   <p>Tentative Daily schedule for Linear Algebra</p>
 
-  <p>
     <tabular>
       <row header="yes" bottom="minor" halign="center">
         <cell >Week</cell>
@@ -142,6 +141,5 @@
         <cell ></cell>
       </row>-->
     </tabular>
-  </p>
-  
+
 </section>
